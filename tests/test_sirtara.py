@@ -12,7 +12,7 @@ AWS = "AK" + "IA" + "ABCDEFGHIJKLMNOP"
 GH = "gh" + "p_" + "aB3dE5gH7jK9mN1pQ3sT5vW7yZ9bC1dE3fG5"
 PRIV = "-----BEGIN " + "RSA PRIVATE" + " KEY-----"
 GOOG = "AI" + "za" + "SyA1b2C3d4E5f6G7h8I9j0K1l2M3n4O5p6Q"
-PASS = "Zx9#kQ2mV7pL"
+PASS = "Zx9#" + "kQ2m" + "V7pL"
 
 
 def names(text):
